@@ -23,6 +23,7 @@ jobs:
           - directory: "."
             commands: |
               node --check src/index.js
+              npm test
     defaults:
       run:
         working-directory: ${{ matrix.directory }}
